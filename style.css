@@ -1,0 +1,222 @@
+/* Genel Ayarlar */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #f0f4f8;
+    color: #333;
+  }
+  
+  /* Container */
+  .container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+  
+  /* Navbar */
+  .main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0072ce;
+    padding: 12px 25px;
+    color: white;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+  
+  .main-nav .logo {
+    font-size: 1.7em;
+    font-weight: bold;
+  }
+  
+  .main-nav .nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background 0.2s;
+  }
+  
+  .main-nav .nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Alt Nav */
+  .sub-nav {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+  }
+  
+  .sub-nav .sport-btn {
+    margin: 0 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background-color: #e6f0ff;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  
+  .sub-nav .sport-btn.active {
+    background-color: #0072ce;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  
+  .sub-nav .sport-btn:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Maç Kartları */
+  .match-card {
+    background-color: #ffffff;
+    padding: 18px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: all 0.2s;
+  }
+  
+  .match-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  }
+  
+  .match-card h4 {
+    margin: 0 0 12px 0;
+  }
+  
+  /* Bahis Butonları */
+  .odds-btn {
+    margin: 5px 5px 5px 0;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e6f0ff;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  
+  .odds-btn:hover {
+    background-color: #cce0ff;
+    transform: scale(1.05);
+  }
+  
+  .odds-btn.active {
+    background-color: #0072ce;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  
+  /* Kupon Paneli */
+  .coupon-panel {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  
+  .coupon-panel h3 {
+    margin-top: 0;
+  }
+  
+  .coupon-panel input {
+    padding: 8px;
+    width: 120px;
+    margin-right: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .coupon-panel button {
+    padding: 8px 16px;
+    background-color: #0072ce;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .coupon-panel button:hover {
+    background-color: #005bb5;
+  }
+  
+  /* Kuponlarım Sayfası */
+  .coupon-card {
+    background-color: #ffffff;
+    padding: 18px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  
+  .coupon-card h4 {
+    margin: 0 0 10px 0;
+  }
+  
+  .coupon-card .coupon-bets div {
+    padding: 5px 0;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .coupon-card .coupon-bets div:last-child {
+    border-bottom: none;
+  }
+  
+  .delete-coupon {
+    margin-top: 12px;
+    padding: 6px 12px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .delete-coupon:hover {
+    background-color: #cc0000;
+  }
+  
+  /* Admin Paneli */
+  #admin-section input, #admin-section select {
+    padding: 6px;
+    margin-right: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  #admin-section button {
+    padding: 8px 16px;
+    background-color: #0072ce;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  #admin-section button:hover {
+    background-color: #005bb5;
+  }
+  
+  /* Responsive */
+  @media screen and (max-width: 768px){
+    .sub-nav {
+      flex-direction: column;
+    }
+    .sub-nav .sport-btn {
+      margin: 6px 0;
+      width: 80%;
+    }
+  }
+  

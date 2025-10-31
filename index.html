@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İBB-İddaa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="main-nav">
+  <div class="logo">İBB-İddaa</div>
+  <div class="nav-links">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="kuponlar.html">Kuponlarım</a>
+    <a href="admin.html">Admin</a>
+  </div>
+</nav>
+
+<div class="sub-nav">
+  <button class="sport-btn active" data-sport="futbol">Futbol</button>
+  <button class="sport-btn" data-sport="okey">Okey</button>
+  <button class="sport-btn" data-sport="satranç">Satranç</button>
+</div>
+
+<div class="container">
+  <div id="matches-container" class="matches-grid"></div>
+  
+  <div class="coupon-panel">
+    <h3>Kupon Paneli</h3>
+    <div id="selected-bets"></div>
+    <input type="number" id="bet-amount" placeholder="Bahis Tutarı">
+    <p>Toplam Kazanç: <span id="total-win">0.00</span>₺</p>
+    <button id="save-coupon">Kuponu Kaydet</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

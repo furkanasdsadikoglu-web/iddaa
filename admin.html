@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Paneli - İBB-İddaa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="main-nav">
+  <div class="logo">İBB-İddaa</div>
+  <div class="nav-links">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="kuponlar.html">Kuponlarım</a>
+    <a href="admin.html">Admin</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div id="login-section">
+    <h3>Admin Girişi</h3>
+    <input type="password" id="admin-pass" placeholder="Şifre">
+    <button id="login-btn">Giriş</button>
+  </div>
+
+  <div id="admin-section" style="display:none;">
+    <h2>Admin Paneli</h2>
+    
+    <!-- Yeni Maç Ekle -->
+    <div>
+      <input type="text" id="new-match-name" placeholder="Maç Adı">
+      <select id="new-match-sport">
+        <option value="futbol">Futbol</option>
+        <option value="okey">Okey</option>
+        <option value="satranç">Satranç</option>
+      </select>
+      <input type="date" id="new-match-date">
+      <input type="time" id="new-match-time">
+      <button id="add-match">Maç Ekle</button>
+    </div>
+
+    <hr>
+
+    <!-- Mevcut Maçlar -->
+    <div id="matches-admin" style="margin-top:20px;"></div>
+  </div>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
